@@ -1,0 +1,10 @@
+C:\Users\User\source\repos\StudentManagerPro\StudentManagerPro\bin\Debug\StudentManagerPro.exe.config
+C:\Users\User\source\repos\StudentManagerPro\StudentManagerPro\bin\Debug\StudentManagerPro.exe
+C:\Users\User\source\repos\StudentManagerPro\StudentManagerPro\bin\Debug\StudentManagerPro.pdb
+C:\Users\User\source\repos\StudentManagerPro\StudentManagerPro\obj\Debug\StudentManagerPro.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\StudentManagerPro\StudentManagerPro\obj\Debug\StudentManagerPro.Form1.resources
+C:\Users\User\source\repos\StudentManagerPro\StudentManagerPro\obj\Debug\StudentManagerPro.Properties.Resources.resources
+C:\Users\User\source\repos\StudentManagerPro\StudentManagerPro\obj\Debug\StudentManagerPro.csproj.GenerateResource.cache
+C:\Users\User\source\repos\StudentManagerPro\StudentManagerPro\obj\Debug\StudentManagerPro.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\StudentManagerPro\StudentManagerPro\obj\Debug\StudentManagerPro.exe
+C:\Users\User\source\repos\StudentManagerPro\StudentManagerPro\obj\Debug\StudentManagerPro.pdb
